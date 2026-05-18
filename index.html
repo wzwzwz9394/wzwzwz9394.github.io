@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="一个面向普通读者的中国历史入门网站，用时间轴、主题线索和文化图景串联数千年历史。">
+    <title>中国历史 | 一眼千年</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header" aria-label="主导航">
+      <a class="brand" href="#top" aria-label="回到首页">
+        <span class="brand-mark">史</span>
+        <span>中国历史</span>
+      </a>
+      <nav class="nav-links" aria-label="页面章节">
+        <a href="#timeline">时间轴</a>
+        <a href="#themes">主线</a>
+        <a href="#gallery">文化</a>
+        <a href="#routes">交流</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <p class="kicker">从早期国家到现代中国</p>
+          <h1 id="hero-title">中国历史</h1>
+          <p class="hero-copy">
+            用清晰的时代脉络、制度变化、思想文化与中外交流，读懂这片土地如何在数千年间不断重组、延续与更新。
+          </p>
+          <div class="hero-actions" aria-label="快速跳转">
+            <a class="primary-link" href="#timeline">进入时间轴</a>
+            <a class="ghost-link" href="#gallery">看文化图景</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="intro-band" aria-labelledby="intro-title">
+        <div class="section-inner intro-grid">
+          <div>
+            <p class="eyebrow">阅读方法</p>
+            <h2 id="intro-title">历史不是一条直线，而是许多线索同时展开。</h2>
+          </div>
+          <p>
+            这个网站把中国历史拆成时代、制度、经济、思想与交流五个入口。你可以先看大时间轴，再用主题线索补上“为什么会这样变化”的答案。
+          </p>
+        </div>
+      </section>
+
+      <section class="section timeline-section" id="timeline" aria-labelledby="timeline-title">
+        <div class="section-inner">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">Chronology</p>
+              <h2 id="timeline-title">中国历史时间轴</h2>
+            </div>
+            <div class="filter-bar" role="group" aria-label="筛选时间轴">
+              <button class="filter-button is-active" type="button" data-filter="all">全部</button>
+              <button class="filter-button" type="button" data-filter="politics">制度</button>
+              <button class="filter-button" type="button" data-filter="culture">思想</button>
+              <button class="filter-button" type="button" data-filter="economy">经济</button>
+              <button class="filter-button" type="button" data-filter="exchange">交流</button>
+            </div>
+          </div>
+
+          <div class="timeline" aria-live="polite">
+            <article class="era-card" data-tags="politics culture">
+              <span class="period">约前2070 - 前1046</span>
+              <h3>夏商：早期国家与青铜文明</h3>
+              <p>城邑、王权、祭祀和青铜礼器构成早期政治秩序。商代甲骨文让后人得以直接看见王室占卜、战争与农事记录。</p>
+            </article>
+            <article class="era-card" data-tags="politics culture economy">
+              <span class="period">前1046 - 前221</span>
+              <h3>西周至春秋战国：礼乐秩序与变法竞争</h3>
+              <p>分封与宗法维持天下结构，诸侯争霸又推动制度改革。铁器、牛耕和城市兴起，百家争鸣塑造后世思想底色。</p>
+            </article>
+            <article class="era-card" data-tags="politics economy exchange">
+              <span class="period">前221 - 220</span>
+              <h3>秦汉：大一统国家的成形</h3>
+              <p>秦统一文字、度量衡与郡县框架，汉代在此基础上扩展治理能力。丝绸之路连通内亚与地中海世界，帝国视野更加开阔。</p>
+            </article>
+            <article class="era-card" data-tags="culture exchange">
+              <span class="period">220 - 589</span>
+              <h3>魏晋南北朝：分裂中的融合</h3>
+              <p>政权更迭频繁，却也是民族迁徙、佛教传播和士人文化活跃的时期。南北之间的差异与互动，为隋唐统一积累了条件。</p>
+            </article>
+            <article class="era-card" data-tags="politics culture exchange economy">
+              <span class="period">581 - 907</span>
+              <h3>隋唐：开放帝国与制度整合</h3>
+              <p>大运河加强南北联系，科举逐渐成为选官主渠道。长安吸纳商旅、僧侣和使节，唐诗、书法与音乐呈现高度开放的气象。</p>
+            </article>
+            <article class="era-card" data-tags="economy culture">
+              <span class="period">960 - 1279</span>
+              <h3>宋辽金西夏：城市、商业与思想转向</h3>
+              <p>宋代城市生活繁荣，印刷、瓷器、纸币和海贸发展迅速。理学兴起，士大夫政治和教育体系更加成熟。</p>
+            </article>
+            <article class="era-card" data-tags="politics exchange economy">
+              <span class="period">1271 - 1368</span>
+              <h3>元：欧亚交通与多民族治理</h3>
+              <p>蒙古帝国网络扩大了人员、技术与物产流动。元代把草原、农耕和海上世界纳入同一政治空间，也留下复杂的治理经验。</p>
+            </article>
+            <article class="era-card" data-tags="politics economy exchange culture">
+              <span class="period">1368 - 1644</span>
+              <h3>明：海陆秩序与城市手工业</h3>
+              <p>明初重建中央权力，郑和航海展现海上能力。中后期白银流入、商业市镇和出版文化发展，社会结构更趋多样。</p>
+            </article>
+            <article class="era-card" data-tags="politics exchange economy">
+              <span class="period">1644 - 1912</span>
+              <h3>清：疆域治理与近代转型压力</h3>
+              <p>清代形成广阔疆域和多元治理结构。十九世纪以后，内外压力叠加，制度、军事、教育与工业化改革成为时代主题。</p>
+            </article>
+            <article class="era-card" data-tags="politics culture exchange">
+              <span class="period">1912 - 1949</span>
+              <h3>民国：共和探索与社会重建</h3>
+              <p>帝制结束后，新的国家形式、教育体系、公共舆论和城市文化不断试验。战争与社会动员深刻影响普通人的生活轨迹。</p>
+            </article>
+            <article class="era-card" data-tags="politics economy exchange">
+              <span class="period">1949 - 至今</span>
+              <h3>现代中国：工业化、改革与全球连接</h3>
+              <p>现代国家建设、工业体系、城市化与改革开放共同改变社会面貌。数字技术、区域发展和国际交流继续塑造新的历史阶段。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section themes-section" id="themes" aria-labelledby="themes-title">
+        <div class="section-inner">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">Themes</p>
+              <h2 id="themes-title">四条主线读中国</h2>
+            </div>
+            <p class="section-note">把年代背后的变化串起来，历史会更容易理解。</p>
+          </div>
+          <div class="theme-grid">
+            <article class="theme-card">
+              <span class="theme-index">01</span>
+              <h3>国家与制度</h3>
+              <p>从分封、郡县到科举、内阁与近代政治转型，治理方式一直在回应疆域、人口和社会流动的变化。</p>
+            </article>
+            <article class="theme-card">
+              <span class="theme-index">02</span>
+              <h3>技术与经济</h3>
+              <p>铁器、造纸、印刷、火药、瓷器、海贸与工业化，共同改变生产效率、知识传播和普通人的生活半径。</p>
+            </article>
+            <article class="theme-card">
+              <span class="theme-index">03</span>
+              <h3>思想与教育</h3>
+              <p>儒、道、法、佛以及近代新学相互激荡，学校、书院、科举和现代教育让知识成为社会上升的重要通道。</p>
+            </article>
+            <article class="theme-card">
+              <span class="theme-index">04</span>
+              <h3>交流与融合</h3>
+              <p>丝绸之路、草原通道、海上贸易和边疆治理，让中国历史始终处在多区域、多民族、多文化的互动之中。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section gallery-section" id="gallery" aria-labelledby="gallery-title">
+        <div class="section-inner">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">Culture</p>
+              <h2 id="gallery-title">文化图景</h2>
+            </div>
+            <p class="section-note">器物、城市和建筑，是理解历史的另一种入口。</p>
+          </div>
+          <div class="gallery-grid">
+            <article class="image-card">
+              <img src="assets/terracotta.jpg" alt="秦始皇兵马俑一号坑">
+              <div class="image-card-body">
+                <span class="period">秦</span>
+                <h3>陵墓与工匠组织</h3>
+                <p>兵马俑展示了秦代高度组织化的手工业体系，也折射出统一帝国对秩序、军队和权力象征的重视。</p>
+              </div>
+            </article>
+            <article class="image-card">
+              <img src="assets/qingming.jpg" alt="清院本清明上河图局部">
+              <div class="image-card-body">
+                <span class="period">宋以来的城市传统</span>
+                <h3>市井生活与商业空间</h3>
+                <p>街巷、桥梁、船只和店铺构成流动的城市画卷，呈现古代中国商业活动和日常生活的密度。</p>
+              </div>
+            </article>
+            <article class="image-card">
+              <img src="assets/forbidden-city.jpg" alt="北京故宫神武门">
+              <div class="image-card-body">
+                <span class="period">明清</span>
+                <h3>都城、礼制与空间秩序</h3>
+                <p>紫禁城以中轴线、院落和门阙组织政治空间，把王朝礼制转化为可以被看见和行走的建筑秩序。</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section routes-section" id="routes" aria-labelledby="routes-title">
+        <div class="section-inner route-layout">
+          <div>
+            <p class="eyebrow">Routes</p>
+            <h2 id="routes-title">沿着路线读历史</h2>
+            <p>
+              中国历史的变化常常沿着道路、河流和海港发生。交通线带来粮食、军队、商人、书籍和信仰，也让地方经验进入更大的世界。
+            </p>
+          </div>
+          <div class="route-panel" aria-label="历史交流路线">
+            <div class="route-line route-land">
+              <span>陆上丝路</span>
+            </div>
+            <div class="route-line route-canal">
+              <span>大运河</span>
+            </div>
+            <div class="route-line route-sea">
+              <span>海上贸易</span>
+            </div>
+            <div class="route-line route-wall">
+              <span>长城地带</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="section-inner footer-grid">
+        <div>
+          <strong>中国历史</strong>
+          <p>一个可以部署到云端的静态历史介绍网站。</p>
+        </div>
+        <div class="credits" aria-label="图片来源">
+          <span>图片：</span>
+          <a href="https://commons.wikimedia.org/wiki/File:The_Great_Wall_of_China_at_Jinshanling-edit.jpg" target="_blank" rel="noreferrer">长城</a>
+          <a href="https://commons.wikimedia.org/wiki/File:Terracotta_Army,_View_of_Pit_1.jpg" target="_blank" rel="noreferrer">兵马俑</a>
+          <a href="https://commons.wikimedia.org/wiki/File:Along_the_River_During_the_Qingming_Festival_(Qing_Court_Version)_18.jpg" target="_blank" rel="noreferrer">清明上河图</a>
+          <a href="https://commons.wikimedia.org/wiki/File:Forbidden_City_Beijing_Shenwumen_Gate.JPG" target="_blank" rel="noreferrer">故宫</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
